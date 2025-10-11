@@ -1,0 +1,14 @@
+{
+  workspaces: [
+    "desktop-pc-wsl",
+    "thinkpad-arch",
+    "notbook-wsl",
+    "work-wsl"
+  ],
+  config-types: [
+    "zshrc",
+    "nvim",
+    "hyprland",
+    "waybar"
+  ]
+}
